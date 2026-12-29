@@ -2,7 +2,9 @@
 
 | Plugin | Install |
 |---|---|
+| [Chai Latte](https://github.com/Michi71/ChaiLatte) | `brew install --cask michi71/tap/chai-latte` |
 | [Donald D500](https://github.com/Michi71/Donald_D500) | `brew install --cask michi71/tap/donald-d500` |
+| [Donald SH1010](https://github.com/Michi71/Donald_SH1010) | `brew install --cask michi71/tap/donald-sh1010` |
 | [Kong M100](https://github.com/Michi71/Kong_M100) | `brew install --cask michi71/tap/kong-m100` |
 | [ToneWerk](https://github.com/Michi71/ToneWerk) | `brew install --cask michi71/tap/tonewerk` |
 
