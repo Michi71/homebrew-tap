@@ -16,9 +16,14 @@ to replace them.
 
 ## Updating a cask after a release
 
-Set `version` and `sha256` (from `shasum -a 256` of the macOS zip) in `Casks/<name>.rb`, then:
+The release workflow of each plugin does it: on a `v*` tag it runs `update-cask.sh`, which puts the version and the checksum
+of the macOS zip into the cask and pushes. Pre-releases (a tag with a hyphen) are left out. The workflows push with a
+deploy key of this repository, stored as the secret `HOMEBREW_TAP_KEY` in each plugin's repository.
+
+By hand, in a clone of this repository:
 
 ```sh
-brew style michi71/tap
-brew audit --cask --online michi71/tap/<name>
+./update-cask.sh kong-m100 1.4.8 KongM100-1.4.8-macOS.zip
 ```
+
+`./test-update-cask.sh` checks the script against a throwaway remote.
