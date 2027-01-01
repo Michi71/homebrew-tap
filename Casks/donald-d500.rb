@@ -1,6 +1,6 @@
 cask "donald-d500" do
-  version "0.6.6"
-  sha256 "0ddef9f91ae08e9f787e50274026120664725dc74ecb18bd97d336ca70e8811f"
+  version "0.7.0"
+  sha256 "6ffd3cb1a6bbc9a0f391f3316ed231045bda416850136aa0c361f6d29ae29b28"
 
   url "https://github.com/Michi71/Donald_D500/releases/download/v#{version}/DonaldD500-#{version}-macOS.zip"
   name "Donald D500"
